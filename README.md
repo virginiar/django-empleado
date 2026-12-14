@@ -2,6 +2,9 @@
 Proyecto básico para practicar Django, basado en la creación de un sistema de registro de empleados.
 Basado en el curso [Curso Django y Django rest framework de básico a profesional](https://www.udemy.com/course/curso-profesional-de-programacion-web-con-python-y-django/).
 
+Conceptos utilizados:
+- Creación de entornos de trabajo
+
 ## Entorno con venv
 - Creación del entorno
 ```bash
@@ -27,4 +30,15 @@ pip install -r requirements.txt
 - Creación del proyecto
 ```bash
 django-admin startproject empleado
+```
+
+## Ejecución del proyecto
+- Ejecución del proyecto (cambiando entorno en manage.py)
+```bash
+python manage.py runserver
+```
+
+- Ejecución de un entorno concreto
+```bash
+python manage.py runserver --settings=empleado.settings.local
 ```
