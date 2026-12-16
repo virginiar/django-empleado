@@ -4,6 +4,7 @@ Basado en el curso [Curso Django y Django rest framework de básico a profesiona
 
 Conceptos utilizados:
 - Creación de entornos de trabajo
+- Organización de aplicaciones
 
 ## Entorno con venv
 - Creación del entorno
@@ -30,6 +31,16 @@ pip install -r requirements.txt
 - Creación del proyecto
 ```bash
 django-admin startproject empleado
+```
+
+- Creación de una aplicación (al nivel de manage.py)
+```bash
+python manage.py startapp <nombre_app>
+```
+
+- Creación de una aplicación (en la carpeta applications)
+```bash
+django-admin startapp <nombre_app>
 ```
 
 ## Ejecución del proyecto
