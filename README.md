@@ -44,6 +44,22 @@ python manage.py startapp <nombre_app>
 django-admin startapp <nombre_app>
 ```
 
+## Gestión de modelos
+- Ejecución de la migración
+```bash
+python manage.py makemigrations
+```
+
+- Aplicación de la migración a la base de datos
+```bash
+python manage.py migrate
+```
+
+- Creación del superusuario
+```bash
+python manage.py createsuperuser
+```
+
 ## Ejecución del proyecto
 - Ejecución del proyecto (cambiando entorno en manage.py)
 ```bash
