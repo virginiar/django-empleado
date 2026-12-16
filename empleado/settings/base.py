@@ -31,6 +31,7 @@ INSTALLED_APPS = [
     # local apps
     'applications.departamento',
     'applications.empleados',
+    'applications.home',
 ]
 
 MIDDLEWARE = [

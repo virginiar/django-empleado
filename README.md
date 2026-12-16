@@ -5,6 +5,7 @@ Basado en el curso [Curso Django y Django rest framework de básico a profesiona
 Conceptos utilizados:
 - Creación de entornos de trabajo
 - Organización de aplicaciones
+- Patrón de diseño Modelo-Vista-Template
 
 ## Entorno con venv
 - Creación del entorno
