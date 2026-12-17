@@ -2,10 +2,13 @@
 Proyecto básico para practicar Django, basado en la creación de un sistema de registro de empleados.
 Basado en el curso [Curso Django y Django rest framework de básico a profesional](https://www.udemy.com/course/curso-profesional-de-programacion-web-con-python-y-django/).
 
+Se utiliza PostgreSQL como base de datos y se añade seguridad utilizando dotenv para proteger las variables de entorno.
+
 Conceptos utilizados:
 - Creación de entornos de trabajo
 - Organización de aplicaciones
 - Patrón de diseño Modelo-Vista-Template
+- Bases de datos: PostgreSQL
 
 ## Entorno con venv
 - Creación del entorno
@@ -27,6 +30,9 @@ pip install django
 ```bash
 pip install -r requirements.txt
 ```
+
+- Variables de entorno
+Crear archivo `.env` con las variables de entorno indicadas en `.env.template`.
 
 ## Creación del proyecto
 - Creación del proyecto
