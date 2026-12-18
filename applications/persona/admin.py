@@ -7,11 +7,17 @@ class EmpleadoAdmin(admin.ModelAdmin):
     """
     Personalizando la visualización de la tabla Empleado
     """
+
+    def full_name(self, obj):
+        # print(obj.first_name)
+        return obj.first_name + ' ' + obj.last_name
+
     list_display = (
         'first_name',
         'last_name',
         'departamento',
         'job',
+        'full_name',
     )
 
     search_fields = ('first_name',)
