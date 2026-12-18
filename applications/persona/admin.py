@@ -14,6 +14,10 @@ class EmpleadoAdmin(admin.ModelAdmin):
         'job',
     )
 
+    search_fields = ('first_name',)
+    list_filter = ('departamento', 'job', 'habilidades',)
+    filter_horizontal = ('habilidades',)
+
 
 admin.site.register(Habilidades)
 admin.site.register(Empleado, EmpleadoAdmin)
