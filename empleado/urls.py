@@ -22,3 +22,8 @@ urlpatterns = [
     # Rutas de aplicaciones locales
     path('', include('applications.home.urls')),
 ]
+
+# Añadiendo urls de terceros
+urlpatterns += [
+    path("ckeditor5/", include('django_ckeditor_5.urls')),
+]

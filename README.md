@@ -3,6 +3,7 @@ Proyecto básico para practicar Django, basado en la creación de un sistema de 
 Basado en el curso [Curso Django y Django rest framework de básico a profesional](https://www.udemy.com/course/curso-profesional-de-programacion-web-con-python-y-django/).
 
 Se utiliza PostgreSQL como base de datos y se añade seguridad utilizando dotenv para proteger las variables de entorno.
+Como editor de texto se utiliza Django CKEditor 5.
 
 Conceptos utilizados:
 - Creación de entornos de trabajo
@@ -10,6 +11,7 @@ Conceptos utilizados:
 - Patrón de diseño Modelo-Vista-Template
 - Bases de datos: PostgreSQL
 - El administrador de Django
+- Aplicaciones de terceros
 
 ## Entorno con venv
 - Creación del entorno
