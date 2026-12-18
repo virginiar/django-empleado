@@ -9,6 +9,7 @@ Conceptos utilizados:
 - Organización de aplicaciones
 - Patrón de diseño Modelo-Vista-Template
 - Bases de datos: PostgreSQL
+- El administrador de Django
 
 ## Entorno con venv
 - Creación del entorno
