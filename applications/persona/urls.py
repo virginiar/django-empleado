@@ -3,6 +3,6 @@ from . import views
 
 urlpatterns = [
     path('listar-todos-empleados/', views.ListAllEmpleados.as_view()),
-    path('listar-por-departamento/',
+    path('listar-por-departamento/<shortname>',
          views.ListByAreaEmpleados.as_view()),
 ]
