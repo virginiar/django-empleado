@@ -8,3 +8,9 @@ class ListAllEmpleados(ListView):
     # 1.- Listar todos los empleados de la empresa
     template_name = 'persona/list_all.html'
     model = Empleado
+
+
+class ListByAreaEmpleados(ListView):
+    # 2.- Listar todos los empleados que pertenecen a un área de la empresa
+    template_name = 'persona/list_by_area.html'
+    queryset = Empleado.objects.filter(departamento__short_name='Contabilidad')
