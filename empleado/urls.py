@@ -21,6 +21,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     # Rutas de aplicaciones locales
     path('', include('applications.home.urls')),
+    path('', include('applications.persona.urls')),
 ]
 
 # Añadiendo urls de terceros

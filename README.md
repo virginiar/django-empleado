@@ -12,6 +12,7 @@ Conceptos utilizados:
 - Bases de datos: PostgreSQL
 - El administrador de Django
 - Aplicaciones de terceros
+- Vistas basadas en clases
 
 ## Entorno con venv
 - Creación del entorno
