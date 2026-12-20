@@ -41,3 +41,13 @@ class ListEmpleadosByKword(ListView):
             first_name = palabra_clave
         )
         return lista
+
+
+class ListHabilidadesEmpleado(ListView):
+    # 5.- Listar habilidades de un empleado
+    template_name = 'persona/list_habilidades.html'
+    context_object_name = 'habilidades'
+
+    def get_queryset(self):
+        empleado = Empleado.objects.get(id=2)
+        return empleado.habilidades.all()

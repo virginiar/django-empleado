@@ -13,6 +13,7 @@ class EmpleadoAdmin(admin.ModelAdmin):
         return obj.first_name + ' ' + obj.last_name
 
     list_display = (
+        'id',
         'first_name',
         'last_name',
         'departamento',
