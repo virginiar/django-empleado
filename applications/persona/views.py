@@ -22,3 +22,20 @@ class ListByAreaEmpleados(ListView):
             departamento__short_name = area)
         return lista
 
+# 3.- Listar empleados por trabajo
+
+
+# 4.- Listar los empleados por palabras clave
+class ListEmpleadosByKword(ListView):
+    """ Lista empleado por palabra clave """
+    template_name = 'persona/list_by_kword.html'
+    context_object_name = 'empleados'
+
+    def get_queryset(self):
+        # print('********************')
+        palabra_clave = self.request.GET.get("kword", '')
+        # print(palabra_clave)
+        lista = Empleado.objects.filter(
+            first_name = palabra_clave
+        )
+        return lista
