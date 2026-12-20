@@ -8,6 +8,8 @@ class ListAllEmpleados(ListView):
     # 1.- Listar todos los empleados de la empresa
     template_name = 'persona/list_all.html'
     model = Empleado
+    paginate_by = 4
+    ordering = 'first_name'
 
 
 class ListByAreaEmpleados(ListView):
