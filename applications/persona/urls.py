@@ -1,6 +1,8 @@
 from django.urls import path
 from . import views
 
+app_name = "persona_app"
+
 urlpatterns = [
     path('listar-todos-empleados/', views.ListAllEmpleados.as_view()),
     path('listar-por-departamento/<shortname>',
@@ -10,4 +12,5 @@ urlpatterns = [
          views.ListHabilidadesEmpleado.as_view()),
     path('ver-empleado/<pk>', views.EmpleadoDetailView.as_view()),
     path('nuevo-empleado/', views.EmpleadoCreateView.as_view()),
+    path('correcto/', views.SuccessView.as_view(), name='correcto'),
 ]

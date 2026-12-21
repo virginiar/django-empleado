@@ -1,7 +1,9 @@
+from django.urls import reverse_lazy
 from django.views.generic import (
     CreateView,
     DetailView, 
-    ListView)
+    ListView,
+    TemplateView)
 
 # Modelos
 from .models import Empleado
@@ -67,11 +69,15 @@ class EmpleadoDetailView(DetailView):
         return context
 
 
+class SuccessView(TemplateView):
+    template_name = "persona/success.html"
+
+
 class EmpleadoCreateView(CreateView):
     template_name = "persona/add.html"
     model = Empleado
     # fields = ('__all__')
     fields = ['first_name', 'last_name', 'job', 'departamento', 'habilidades']
-    success_url = '/nuevo-empleado'
+    success_url = reverse_lazy('persona_app:correcto')
     
     
