@@ -1,4 +1,7 @@
-from django.views.generic import DetailView, ListView
+from django.views.generic import (
+    CreateView,
+    DetailView, 
+    ListView)
 
 # Modelos
 from .models import Empleado
@@ -62,3 +65,13 @@ class EmpleadoDetailView(DetailView):
         # todo un proceso para determinar si es el empleado del mes
         context['titulo'] = 'Empleado del mes'
         return context
+
+
+class EmpleadoCreateView(CreateView):
+    template_name = "persona/add.html"
+    model = Empleado
+    # fields = ('__all__')
+    fields = ['first_name', 'last_name', 'job', 'departamento', 'habilidades']
+    success_url = '/nuevo-empleado'
+    
+    
