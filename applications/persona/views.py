@@ -56,3 +56,9 @@ class ListHabilidadesEmpleado(ListView):
 class EmpleadoDetailView(DetailView):
     model = Empleado
     template_name = 'persona/detail_empleado.html'
+
+    def get_context_data(self, **kwargs):
+        context = super(EmpleadoDetailView, self).get_context_data(**kwargs)
+        # todo un proceso para determinar si es el empleado del mes
+        context['titulo'] = 'Empleado del mes'
+        return context
