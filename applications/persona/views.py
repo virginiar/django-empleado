@@ -1,4 +1,4 @@
-from django.views.generic import ListView
+from django.views.generic import DetailView, ListView
 
 # Modelos
 from .models import Empleado
@@ -51,3 +51,8 @@ class ListHabilidadesEmpleado(ListView):
     def get_queryset(self):
         empleado = Empleado.objects.get(id=2)
         return empleado.habilidades.all()
+
+
+class EmpleadoDetailView(DetailView):
+    model = Empleado
+    template_name = 'persona/detail_empleado.html'
