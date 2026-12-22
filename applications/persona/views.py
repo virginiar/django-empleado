@@ -79,5 +79,12 @@ class EmpleadoCreateView(CreateView):
     # fields = ('__all__')
     fields = ['first_name', 'last_name', 'job', 'departamento', 'habilidades']
     success_url = reverse_lazy('persona_app:correcto')
+
+    def form_valid(self, form):
+        # logica del proceso
+        empleado = form.save(commit=False)
+        empleado.full_name = empleado.first_name + ' ' + empleado.last_name
+        empleado.save()
+        return super(EmpleadoCreateView, self).form_valid(form)
     
     
