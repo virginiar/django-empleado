@@ -1,6 +1,7 @@
 from django.urls import reverse_lazy
 from django.views.generic import (
     CreateView,
+    DeleteView,
     DetailView, 
     ListView,
     TemplateView,
@@ -114,3 +115,9 @@ class EmpleadoUpdateView(UpdateView):
         print('************ MÉTODO form valid ****************')
         print('****************************')
         return super(EmpleadoUpdateView, self).form_valid(form)
+
+
+class EmpleadoDeleteView(DeleteView):
+    model = Empleado
+    template_name = "persona/delete.html"
+    success_url = reverse_lazy('persona_app:correcto')

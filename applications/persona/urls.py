@@ -15,4 +15,6 @@ urlpatterns = [
     path('correcto/', views.SuccessView.as_view(), name='correcto'),
     path('modificar-empleado/<pk>/', views.EmpleadoUpdateView.as_view(),
          name='modificar_empleado'),
+    path('eliminar-empleado/<pk>/', views.EmpleadoDeleteView.as_view(),
+         name='eliminar_empleado'),
 ]
