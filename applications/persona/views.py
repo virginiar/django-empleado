@@ -3,7 +3,8 @@ from django.views.generic import (
     CreateView,
     DetailView, 
     ListView,
-    TemplateView)
+    TemplateView,
+    UpdateView)
 
 # Modelos
 from .models import Empleado
@@ -87,4 +88,15 @@ class EmpleadoCreateView(CreateView):
         empleado.save()
         return super(EmpleadoCreateView, self).form_valid(form)
     
-    
+
+class EmpleadoUpdateView(UpdateView):
+    template_name = "persona/update.html"
+    model = Empleado
+    fields = [
+        'first_name',
+        'last_name',
+        'job',
+        'departamento',
+        'habilidades',
+    ]
+    success_url = reverse_lazy('persona_app:correcto')
