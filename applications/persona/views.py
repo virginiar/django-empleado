@@ -100,3 +100,17 @@ class EmpleadoUpdateView(UpdateView):
         'habilidades',
     ]
     success_url = reverse_lazy('persona_app:correcto')
+
+    def post(self, request, *args, **kwargs):
+        self.object = self.get_object()
+        print('************ MÉTODO post ****************')
+        print('=====================')
+        print(request.POST)
+        print(request.POST['last_name'])
+        return super().post(request, *args, **kwargs)
+
+    def form_valid(self, form):
+        # logica del proceso
+        print('************ MÉTODO form valid ****************')
+        print('****************************')
+        return super(EmpleadoUpdateView, self).form_valid(form)
