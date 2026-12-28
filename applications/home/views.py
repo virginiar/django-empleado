@@ -1,5 +1,5 @@
 from django.views.generic import (
-    ListView, TemplateView)
+    CreateView, ListView, TemplateView)
 
 from .models import Prueba
 
@@ -18,3 +18,10 @@ class ModeloPruebaListView(ListView):
     model = Prueba
     template_name = "home/pruebas.html"
     context_object_name = 'mi_lista_prueba'
+
+
+class PruebaCreateView(CreateView):
+    template_name = "home/add.html"
+    model = Prueba
+    success_url = '/home'
+    fields = ('__all__')
