@@ -7,4 +7,11 @@ class PruebaForm(forms.ModelForm):
     class Meta:
         model = Prueba
         fields = ('__all__')
+
+    def clean_cantidad(self):
+        cantidad = self.cleaned_data['cantidad']
+        if cantidad < 10:
+            raise forms.ValidationError('Ingrese un número mayor a 10')
+
+        return cantidad
         
