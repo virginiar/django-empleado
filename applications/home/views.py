@@ -2,6 +2,7 @@ from django.views.generic import (
     CreateView, ListView, TemplateView)
 
 from .models import Prueba
+from .forms import PruebaForm
 
 # Create your views here.
 class IndexView(TemplateView):
@@ -24,4 +25,4 @@ class PruebaCreateView(CreateView):
     template_name = "home/add.html"
     model = Prueba
     success_url = '/home'
-    fields = ('__all__')
+    form_class = PruebaForm
