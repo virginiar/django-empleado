@@ -13,6 +13,7 @@ Conceptos utilizados:
 - El administrador de Django
 - Aplicaciones de terceros
 - Vistas basadas en clases
+- Formularios en Django
 
 ## Entorno con venv
 - Creación del entorno
