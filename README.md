@@ -14,6 +14,7 @@ Conceptos utilizados:
 - Aplicaciones de terceros
 - Vistas basadas en clases
 - Formularios en Django
+- Archivos estáticos en Django
 
 ## Entorno con venv
 - Creación del entorno
