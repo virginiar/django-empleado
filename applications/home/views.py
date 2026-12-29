@@ -26,3 +26,7 @@ class PruebaCreateView(CreateView):
     model = Prueba
     success_url = '/home'
     form_class = PruebaForm
+
+
+class ResumeFoundationView(TemplateView):
+    template_name = 'home/resume_foundation.html'

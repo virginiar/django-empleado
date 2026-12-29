@@ -15,6 +15,7 @@ Conceptos utilizados:
 - Vistas basadas en clases
 - Formularios en Django
 - Archivos estáticos en Django
+- Cuadrículas en Foundation
 
 ## Entorno con venv
 - Creación del entorno
