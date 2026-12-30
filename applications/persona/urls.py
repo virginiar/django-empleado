@@ -4,6 +4,7 @@ from . import views
 app_name = "persona_app"
 
 urlpatterns = [
+    path('', views.InicioView.as_view(), name='inicio'),
     path('listar-todos-empleados/', views.ListAllEmpleados.as_view()),
     path('listar-por-departamento/<shortname>',
          views.ListByAreaEmpleados.as_view()),
