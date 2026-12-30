@@ -30,3 +30,15 @@ class PruebaCreateView(CreateView):
 
 class ResumeFoundationView(TemplateView):
     template_name = 'home/resume_foundation.html'
+
+
+class HomeTemplate1View(TemplateView):
+    template_name = 'home/home1.html'
+
+
+class HomeTemplate2View(TemplateView):
+    template_name = 'home/home2.html'
+
+
+class HomeTemplate3View(TemplateView):
+    template_name = 'home/home3.html'
