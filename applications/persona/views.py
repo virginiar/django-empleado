@@ -19,9 +19,16 @@ class InicioView(TemplateView):
 class ListAllEmpleados(ListView):
     # 1.- Listar todos los empleados de la empresa
     template_name = 'persona/list_all.html'
-    model = Empleado
     paginate_by = 4
     ordering = 'first_name'
+    context_object_name = 'empleados'
+
+    def get_queryset(self):
+        palabra_clave = self.request.GET.get("kword", '')
+        lista = Empleado.objects.filter(
+            full_name__icontains=palabra_clave
+        )
+        return lista
 
 
 class ListByAreaEmpleados(ListView):
