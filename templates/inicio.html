@@ -1,11 +1,49 @@
 {% extends 'base.html' %}
 
+{% load static %}
+
 {% block title %} Página de inicio Sistema de Empleados {% endblock title %}
 
 {% block content %}
 
 {% include 'includes/header.html' %}
 
-<h1>Página de inicio</h1> 
+<!-- inicio de la imagen de portada -->
+<div class="grid-x align-center">
+  <div class="cell">
+    <div class="orbit" role="region" aria-label="Sistema de registro de empleados" data-orbit>
+      <div class="orbit-wrapper">
+        <ul class="orbit-container">
+          <li class="is-active orbit-slide">
+            <figure class="orbit-figure">
+              <img class="orbit-image" src="{% static 'img/20.jpg' %}" alt="Empleados">
+              <figcaption class="orbit-caption">Nuestro equipo</figcaption>
+            </figure>
+          </li>
+          <li class="orbit-slide">
+            <figure class="orbit-figure">
+                <img class="orbit-image" src="{% static 'img/30.jpg' %}" alt="Empleados">
+                <figcaption class="orbit-caption">Gestiona tu registro de empleados</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- fin de la imagen de portada -->
+
+<!-- bloque de bienvenida -->
+<div class="grid-x align-center">
+  <h1 class="cell large-8" style="font-size: 25px; text-align: center;">Bienvenido al Sistema de Registro de Empleados</h1>
+  <div class="cell large-7">
+    <div class="callout success">
+      <h5>Registra y controla empleados</h5>
+      <p>Este es un sistema de ejemplo con el que aprendemos a utilizar Django como una herramienta para el desarrollo de proyectos web.</p>
+      <a href="#">Ver empleados</a>
+    </div>
+  </div>
+</div>
+<!-- fin de bloque de bienvenida -->
 
 {% endblock content %}
